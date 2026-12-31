@@ -1,0 +1,17 @@
+/.venv/
+/outputs/
+/checkpoints/
+/datasets/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.sens
+*.mkv
+*.bin
+__pycache__/
+*.pyc
+*.egg-info/
+/build/
+/dist/

@@ -1,0 +1,32 @@
+defaults:
+  - base
+  - _self_
+
+test_config:
+  normalize_scene: false
+  load_data_fields:
+    - images
+    - extrinsics_c2w
+    - intrinsics
+    - depths
+    - world_points
+    - point_masks
+
+test_datasets:
+  sevenscenes_chess:
+    _target_: dvlt.data.datasets.parser.dataverse.DataverseEvalDataset
+    view_ranking: "index"
+    view_sampling: "uniform"
+    max_frames: 8
+    dataverse_cfg:
+      target: "sevenscenes.SevenScenes"
+      params:
+        data_root: "${user.data_root}/test/sevenscenes"
+        split: "test"
+        scenes: ["chess"]
+        depth_source: "proj"
+        max_depth: 10.0
+        min_depth: 0.1
+
+test_num_workers: 2
+distributed_eval: false

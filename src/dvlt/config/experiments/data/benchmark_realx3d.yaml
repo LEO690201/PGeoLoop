@@ -1,0 +1,15 @@
+defaults:
+  - base
+  - test_datasets:
+    - realx3d
+  - _self_
+
+test_config:
+  normalize_scene: false
+  load_data_fields:
+    - images
+    - extrinsics_c2w
+    - intrinsics
+    - depths
+    - world_points
+    - point_masks

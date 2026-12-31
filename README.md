@@ -1,6 +1,7 @@
 # PGeoLoop
 
-**Progressive Geometric Refinement in Loop Transformers**  
+**Progressive Geometric Refinement in Loop Transformers**
+
 Guangli Hu*, Yayun Xiao*, Duo Liu (* equal contribution)
 
 PGeoLoop extends [DéjàView](https://github.com/nv-tlabs/dvlt) for feed-forward multi-view 3D reconstruction. Early Geometric Adaptation (EGA) schedules Cross-View Geometric Aggregation (CGA) on register queries and patch values in the first loop steps. Fine-Grained Geometric Readout (FGR) uses the terminal state to retrieve subpatch evidence across views for depth decoding. The released DéjàView backbone remains frozen.

@@ -1,0 +1,12 @@
+realx3d:
+  _target_: dvlt.data.datasets.parser.dataverse.DataverseEvalDataset
+  max_frames: 12
+  view_sampling: "uniform"
+  view_order: "identity"
+  dataverse_cfg:
+    target: "realx3d.RealX3D"
+    params:
+      root_path: "${user.data_root}/RealX3D/data_4/motion_mild/Limon"
+      depth_root_path: "${user.data_root}/RealX3D/pointclouds/Limon/depth"
+      split: "val"
+      corrupt_frame: ""

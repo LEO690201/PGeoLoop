@@ -1,0 +1,12 @@
+tum_rgbd:
+  _target_: dvlt.data.datasets.parser.dataverse.DataverseEvalDataset
+  max_frames: 12
+  frame_indices: null
+  view_sampling: "uniform"
+  dataverse_cfg:
+    target: "tum_rgbd.TUMRGBD"
+    params:
+      root_path: "${user.data_root}/tum"
+      sequence: "rgbd_dataset_freiburg3_walking_halfsphere"
+      rgb_depth_tolerance: 0.02
+      pose_tolerance: 0.02

@@ -1,0 +1,15 @@
+defaults:
+  - base
+  - test_datasets:
+    - arkitscenes_faro_one
+  - _self_
+
+test_config:
+  normalize_scene: false
+  load_data_fields:
+    - images
+    - depths
+    - extrinsics_c2w
+    - intrinsics
+    - world_points
+    - point_masks

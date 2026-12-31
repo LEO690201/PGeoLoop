@@ -1,0 +1,28 @@
+defaults:
+  - base
+  - train_datasets:
+    - sevenscenes
+  - test_datasets:
+    - sevenscenes
+  - _self_
+
+train_config: {}
+test_config:
+  normalize_scene: false
+  load_data_fields:
+    - images
+    - extrinsics_c2w
+    - intrinsics
+    - depths
+    - world_points
+    - point_masks
+
+image_size: 504
+patch_size: 14
+images_per_batch: 8
+images_per_element: 8
+aspect_ratios: 0.75
+train_num_workers: 4
+train_prefetch_factor: 2
+test_num_workers: 4
+distributed_eval: false

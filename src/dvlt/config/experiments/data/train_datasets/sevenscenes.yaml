@@ -1,0 +1,15 @@
+sevenscenes:
+  _target_: dvlt.data.datasets.parser.dataverse.DataverseTrainDataset
+  view_ranking: "pose"
+  view_sampling: "random"
+  window_size_ratio: 10.0
+  dataverse_cfg:
+    target: "sevenscenes.SevenScenes"
+    params:
+      data_root: "${user.data_root}/train/sevenscenes"
+      split: "train"
+      scenes: [chess, fire, heads, office, pumpkin, redkitchen, stairs]
+      depth_source: "proj"
+      pose_frame: "rgb"
+      max_depth: 10.0
+      min_depth: 0.1
