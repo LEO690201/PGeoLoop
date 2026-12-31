@@ -62,7 +62,7 @@ dev = [
     "pytest==8.4.1",
     "ruff==0.12.1",
 ]
-all = ["dvlt[demos,dev]"]
+all = ["pgeoloop[demos,dev]"]
 
 
 # Using setuptools as the build backend
